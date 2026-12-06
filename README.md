@@ -8,8 +8,8 @@
 
 ## What I'm Up To
 
-- Rust.
-- Studying more about system design.
+- DSA
+- Studying more about OOPS in Java.
 - Learning the ways of the Jedi. 
 
 ## Currently Listening
